@@ -1640,6 +1640,8 @@
 
         function resetToHome() {
             console.log("🔘 resetToHome() called");
+            const overlay = document.getElementById('winOverlay');
+            overlay.classList.remove('show');
             exitGame();
         }
 
